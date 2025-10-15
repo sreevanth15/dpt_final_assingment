@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# Spark
+metastore_db/
+derby.log
+spark-warehouse/
+*.log
+
+# Data files (except sample data)
+data/processed/
+*.parquet
+*.csv.gz
+*.json.gz
+
+# Models
+models/*.pkl
+models/*.joblib
+models/*.h5
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.bak
+
+# Environment
+.env
+.env.local
+
+# Kafka & Docker volumes
+kafka-data/
+zookeeper-data/
+postgres-data/
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+tmp/
+temp/
+.cache/
